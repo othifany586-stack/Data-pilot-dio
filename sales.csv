@@ -1,0 +1,17 @@
+data;pedido;categoria;status;cliente;cidade;quantidade;preco
+02/01/2026;P001;Eletronicos;Concluido;C001;Sao Paulo;1;2500,00
+05/01/2026;P002;Moda;Concluido;C002;Campinas;2;120,00
+08/01/2026;P003;Casa;Cancelado;C003;Santos;1;350,00
+12/01/2026;P004;Eletronicos;Concluido;C004;Sao Paulo;1;1800,00
+18/01/2026;P005;Moda;Concluido;C001;Santos;3;80,00
+03/02/2026;P006;Casa;Concluido;C005;Campinas;2;240,00
+09/02/2026;P007;Eletronicos;Cancelado;C006;Sao Paulo;1;900,00
+14/02/2026;P008;Moda;Concluido;C007;Sao Paulo;1;160,00
+20/02/2026;P009;Casa;Concluido;C002;Santos;1;520,00
+04/03/2026;P010;Eletronicos;Concluido;C008;Campinas;1;3200,00
+11/03/2026;P011;Moda;Concluido;C009;Santos;2;110,00
+17/03/2026;P012;Casa;Concluido;C010;Sao Paulo;1;430,00
+23/03/2026;P013;Eletronicos;Concluido;C001;Campinas;1;2100,00
+02/04/2026;P014;Moda;Cancelado;C011;Sao Paulo;1;200,00
+10/04/2026;P015;Casa;Concluido;C012;Santos;2;190,00
+19/04/2026;P016;Eletronicos;Concluido;C013;Santos;1;2750,00
